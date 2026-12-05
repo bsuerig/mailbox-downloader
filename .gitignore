@@ -1,0 +1,7 @@
+config.yaml
+*.xlsx
+/.venv
+/build
+/release
+/__pycache__
+*.exe
